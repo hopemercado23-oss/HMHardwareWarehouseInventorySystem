@@ -1,0 +1,4492 @@
+/* ============================================ 
+   STYLE.CSS - HM Hardware Warehouse Inventory System 
+   Consolidated styles for all pages 
+============================================ */ 
+ 
+/* ================================= 
+   GENERAL 
+================================= */ 
+ 
+* { 
+    box-sizing: border-box; 
+} 
+ 
+body { 
+    margin: 0; 
+    background: #f0f2f8; 
+    font-family: 'Inter', sans-serif; 
+    color: #14213d; 
+} 
+ 
+/* ================================= 
+   SIDEBAR 
+================================= */ 
+ 
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    max-height: 100vh;
+    position: fixed;
+    left: 0;
+    top: 0;
+    background: linear-gradient(180deg, #0d1b2a 0%, #1b3a5c 50%, #1a2a44 100%);
+    color: white;
+    padding: 20px 15px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+    box-sizing: border-box;
+}   
+ 
+/* ================================= 
+   BRAND 
+================================= */ 
+ 
+.brand {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    flex-shrink: 0;
+}
+ 
+.brand-icon { 
+    width: 58px; 
+    height: 58px; 
+    margin: auto; 
+    border-radius: 17px; 
+    background: rgba(255, 255, 255, 0.12); 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 29px; 
+    margin-bottom: 9px; 
+} 
+ 
+.brand-title { 
+    font-size: 17px; 
+    font-weight: 800; 
+    letter-spacing: 0.4px; 
+} 
+ 
+.brand-subtitle { 
+    font-size: 10px; 
+    letter-spacing: 2px; 
+    opacity: 0.7; 
+    margin-top: 3px; 
+} 
+ 
+/* ================================= 
+   SIDEBAR MENU 
+================================= */ 
+ 
+.sidebar-menu {
+    margin-top: 16px;
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 4px;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+}
+
+/* Webkit scrollbar (Chrome, Edge, Safari) */
+.sidebar-menu::-webkit-scrollbar {
+    width: 4px;
+}
+
+.sidebar-menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.sidebar-menu::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+}
+
+.sidebar-menu::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.35);
+}
+ 
+.sidebar-menu a { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    color: rgba(255, 255, 255, 0.75); 
+    text-decoration: none; 
+    padding: 12px 13px; 
+    border-radius: 11px; 
+    margin-bottom: 4px; 
+    font-size: 14px; 
+    font-weight: 500; 
+    transition: 0.25s; 
+} 
+ 
+.sidebar-menu a i { 
+    font-size: 19px; 
+    width: 24px; 
+    text-align: center; 
+} 
+ 
+.sidebar-menu a:hover { 
+    background: rgba(255, 255, 255, 0.1); 
+    color: white; 
+} 
+ 
+.sidebar-menu a.active { 
+    background: #1478ff; 
+    color: white; 
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3); 
+} 
+ 
+/* ================================= 
+   SIDEBAR LOGOUT 
+================================= */ 
+ 
+.sidebar-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 15px;
+    flex-shrink: 0;
+    margin-top: 0;
+    background: transparent;
+}
+.logout-link { 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    padding: 12px 13px; 
+    border-radius: 11px; 
+    color: rgba(255, 255, 255, 0.75); 
+    text-decoration: none; 
+    font-size: 14px; 
+    font-weight: 500; 
+    transition: 0.25s; 
+} 
+ 
+.logout-link:hover { 
+    background: #dc3545; 
+    color: white; 
+} 
+ 
+.logout-link i { 
+    font-size: 19px; 
+} 
+ 
+/* ================================= 
+   MAIN AREA 
+================================= */ 
+ 
+.main { 
+    margin-left: 220px; 
+    min-height: 100vh; 
+} 
+ 
+/* ================================= 
+   TOP HEADER 
+================================= */ 
+ 
+.top-header { 
+    height: 70px; 
+    background: white; 
+    border-bottom: 1px solid #e8ebf0; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 0 28px; 
+    position: sticky; 
+    top: 0; 
+    z-index: 999; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02); 
+} 
+ 
+.system-name { 
+    font-size: 18px; 
+    font-weight: 800; 
+    color: #111d3a; 
+} 
+ 
+.header-right { 
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+} 
+ 
+.profile { 
+    display: flex; 
+    align-items: center; 
+    gap: 9px; 
+} 
+ 
+.profile-icon { 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; 
+    background: #e9f2ff; 
+    color: #1478ff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 21px; 
+} 
+ 
+.profile-name { 
+    font-size: 13px; 
+    font-weight: 700; 
+} 
+ 
+.profile-role { 
+    font-size: 11px; 
+    color: #7a8395; 
+} 
+ 
+/* ================================= 
+   CONTENT 
+================================= */ 
+ 
+.content { 
+    padding: 28px 32px; 
+} 
+ 
+/* ================================= 
+   CARD BOX 
+================================= */ 
+ 
+.card-box { 
+    background: white; 
+    padding: 30px; 
+    border-radius: 20px; 
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05); 
+    margin-bottom: 28px; 
+    border: 1px solid rgba(0, 0, 0, 0.03); 
+    transition: box-shadow 0.3s ease; 
+} 
+ 
+.card-box:hover { 
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08); 
+} 
+ 
+/* ================================= 
+   PAGE TITLE 
+================================= */ 
+ 
+.page-title { 
+    font-size: 28px; 
+    font-weight: 800; 
+    color: #1a2332; 
+    letter-spacing: -0.5px; 
+} 
+ 
+.page-title i { 
+    color: #1478ff; 
+    margin-right: 10px; 
+} 
+ 
+.page-subtitle { 
+    color: #6b7a8f; 
+    font-size: 14px; 
+    font-weight: 400; 
+    margin-top: 4px; 
+} 
+ 
+/* ================================= 
+   BACK BUTTON 
+================================= */ 
+ 
+.back-btn { 
+    background: #212529; 
+    color: white; 
+    border: none; 
+    border-radius: 10px; 
+    padding: 9px 18px; 
+    text-decoration: none; 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 8px; 
+    font-weight: 500; 
+    font-size: 14px; 
+    transition: 0.25s; 
+} 
+ 
+.back-btn:hover { 
+    background: #343a40; 
+    color: white; 
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); 
+} 
+ 
+/* ================================= 
+   FORM STYLES 
+================================= */ 
+ 
+.form-label { 
+    font-weight: 600; 
+    font-size: 13px; 
+    color: #1a2332; 
+    margin-bottom: 4px; 
+} 
+ 
+.form-control { 
+    border-radius: 10px; 
+    padding: 10px 14px; 
+    border: 1px solid #e2e6ee; 
+    background: #fafbfc; 
+    font-size: 14px; 
+    transition: 0.2s; 
+} 
+ 
+.form-control:focus { 
+    border-color: #1478ff; 
+    box-shadow: 0 0 0 3px rgba(20, 120, 255, 0.12); 
+    background: white; 
+} 
+ 
+.form-control::placeholder { 
+    color: #aab3c5; 
+} 
+ 
+.form-select { 
+    border-radius: 10px; 
+    border: 1px solid #e2e6ee; 
+    padding: 10px 14px; 
+    font-size: 14px; 
+    transition: 0.2s; 
+    background: #fafbfc; 
+} 
+ 
+.form-select:focus { 
+    border-color: #1478ff; 
+    box-shadow: 0 0 0 3px rgba(20, 120, 255, 0.12); 
+} 
+ 
+/* ================================= 
+   SUMMARY CARDS 
+================================= */ 
+ 
+.summary-card { 
+    background: white; 
+    padding: 24px 20px; 
+    border-radius: 16px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04); 
+    height: 100%; 
+    transition: all 0.3s ease; 
+    border: 1px solid rgba(0, 0, 0, 0.03); 
+    position: relative; 
+    overflow: hidden; 
+} 
+ 
+.summary-card::before { 
+    content: ''; 
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    right: 0; 
+    height: 3px; 
+    border-radius: 16px 16px 0 0; 
+} 
+ 
+.summary-card:hover { 
+    transform: translateY(-4px); 
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08); 
+} 
+ 
+.summary-card.blue::before { 
+    background: linear-gradient(90deg, #1478ff, #0d5cdb); 
+} 
+ 
+.summary-card.green::before { 
+    background: linear-gradient(90deg, #159957, #0d7a43); 
+} 
+ 
+.summary-card.red::before { 
+    background: linear-gradient(90deg, #ef4058, #dc3545); 
+} 
+ 
+.summary-card.yellow::before { 
+    background: linear-gradient(90deg, #ffb800, #e09b00); 
+} 
+ 
+.summary-card.purple::before { 
+    background: linear-gradient(90deg, #6f42c1, #5a32a3); 
+} 
+ 
+.summary-card.teal::before { 
+    background: linear-gradient(90deg, #20c997, #0fa87a); 
+} 
+ 
+.summary-title { 
+    color: #6b7a8f; 
+    font-size: 12px; 
+    font-weight: 600; 
+    text-transform: uppercase; 
+    letter-spacing: 0.8px; 
+} 
+ 
+.summary-number { 
+    font-size: 32px; 
+    font-weight: 800; 
+    color: #1a2332; 
+    margin-top: 4px; 
+    line-height: 1.2; 
+} 
+ 
+.summary-number.green { 
+    color: #159957; 
+} 
+ 
+.summary-number.red { 
+    color: #ef4058; 
+} 
+ 
+.summary-number.blue { 
+    color: #1478ff; 
+} 
+ 
+.summary-number.yellow { 
+    color: #e09b00; 
+} 
+ 
+.summary-number.purple { 
+    color: #6f42c1; 
+} 
+ 
+.summary-number.teal { 
+    color: #20c997; 
+} 
+ 
+.summary-icon { 
+    font-size: 24px; 
+    opacity: 0.7; 
+    margin-bottom: 8px; 
+} 
+ 
+.summary-label { 
+    font-size: 12px; 
+    color: #6b7a8f; 
+    font-weight: 400; 
+} 
+ 
+.summary-link { 
+    margin-top: 8px; 
+    font-size: 12px; 
+    font-weight: 600; 
+    color: #1478ff; 
+    text-decoration: none; 
+    display: inline-block; 
+} 
+ 
+.summary-link:hover { 
+    text-decoration: underline; 
+} 
+ 
+.summary-link.red { 
+    color: #ef4058; 
+} 
+ 
+.summary-link.green { 
+    color: #159957; 
+} 
+ 
+/* ================================= 
+   TABLE - MODERN CLEAN 
+================================= */ 
+ 
+.table-modern { 
+    border-collapse: separate; 
+    border-spacing: 0 6px; 
+    width: 100%; 
+} 
+ 
+.table-modern thead th { 
+    background: #f8fafc; 
+    color: #6b7a8f; 
+    font-weight: 700; 
+    font-size: 11px; 
+    text-transform: uppercase; 
+    letter-spacing: 0.8px; 
+    padding: 14px 18px; 
+    border: none; 
+    border-bottom: 2px solid #e8ecf2; 
+} 
+ 
+.table-modern tbody td { 
+    background: white; 
+    padding: 14px 18px; 
+    border: none; 
+    border-radius: 10px; 
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02); 
+    vertical-align: middle; 
+    font-size: 14px; 
+    color: #1a2332; 
+    transition: all 0.2s ease; 
+} 
+ 
+.table-modern tbody tr:hover td { 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06); 
+    transform: scale(1.002); 
+} 
+ 
+.table-modern tbody td:first-child { 
+    border-radius: 10px 0 0 10px; 
+} 
+ 
+.table-modern tbody td:last-child { 
+    border-radius: 0 10px 10px 0; 
+} 
+ 
+/* ================================= 
+   BADGES 
+================================= */ 
+ 
+.badge-modern { 
+    padding: 6px 14px; 
+    font-weight: 600; 
+    font-size: 11px; 
+    border-radius: 50px; 
+    letter-spacing: 0.3px; 
+    display: inline-block; 
+} 
+ 
+.badge-stockin { 
+    background: #d4f5e6; 
+    color: #0d7a43; 
+} 
+ 
+.badge-stockout { 
+    background: #fff4d6; 
+    color: #b8860b; 
+} 
+ 
+.badge-defect { 
+    background: #fde8ec; 
+    color: #c62828; 
+} 
+ 
+.badge-add { 
+    background: #eaf3ff; 
+    color: #0d5cdb; 
+} 
+ 
+.badge-edit { 
+    background: #e8f4fd; 
+    color: #0d5cdb; 
+} 
+ 
+.badge-delete { 
+    background: #fde8ec; 
+    color: #c62828; 
+} 
+ 
+.badge-instock { 
+    background: #d4f5e6; 
+    color: #0d7a43; 
+} 
+ 
+.badge-lowstock { 
+    background: #fff4d6; 
+    color: #b8860b; 
+} 
+ 
+.badge-outofstock { 
+    background: #fde8ec; 
+    color: #c62828; 
+} 
+ 
+.badge-login { 
+    background: #d4f5e6; 
+    color: #0d7a43; 
+} 
+ 
+.badge-logout { 
+    background: #fde8ec; 
+    color: #c62828; 
+} 
+ 
+.row-edit { 
+    background-color: #f0f7fe !important; 
+} 
+ 
+.row-delete { 
+    background-color: #fde8ec !important; 
+} 
+ 
+/* ================================= 
+   FILTER SECTION 
+================================= */ 
+ 
+.filter-section { 
+    background: #f8fafc; 
+    border-radius: 12px; 
+    padding: 16px 20px; 
+} 
+ 
+/* ================================= 
+   DATE CARD 
+================================= */ 
+ 
+.date-card { 
+    background: white; 
+    border-radius: 12px; 
+    padding: 12px 20px; 
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06); 
+} 
+ 
+.date-icon { 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 10px; 
+    background: #eaf3ff; 
+    color: #1478ff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 18px; 
+} 
+ 
+.date-title { 
+    font-size: 13px; 
+    font-weight: 700; 
+} 
+ 
+.date-subtitle { 
+    font-size: 11px; 
+    color: #7a8395; 
+    margin-top: 2px; 
+} 
+ 
+/* ================================= 
+   SEARCH INPUT 
+================================= */ 
+ 
+.search-input { 
+    border-radius: 10px; 
+    padding: 10px 14px; 
+    border: 1px solid #e2e6ee; 
+    font-size: 14px; 
+    transition: 0.2s; 
+} 
+ 
+.search-input:focus { 
+    border-color: #1478ff; 
+    box-shadow: 0 0 0 3px rgba(20, 120, 255, 0.12); 
+} 
+ 
+/* ================================= 
+   BUTTONS 
+================================= */ 
+ 
+.btn-export { 
+    background: #198754; 
+    color: white; 
+} 
+ 
+.btn-export:hover { 
+    background: #157347; 
+    color: white; 
+} 
+ 
+/* ================================= 
+   INFO BOX 
+================================= */ 
+ 
+.info-box { 
+    background: #eef6ff; 
+    border: 1px solid #b6d4fe; 
+    border-radius: 10px; 
+    padding: 14px 18px; 
+    margin-top: 20px; 
+    color: #1a2332; 
+    font-size: 14px; 
+    display: flex; 
+    align-items: flex-start; 
+    gap: 10px; 
+} 
+ 
+.info-box i { 
+    color: #1478ff; 
+    font-size: 20px; 
+    margin-top: 2px; 
+} 
+ 
+.info-box strong { 
+    color: #0d6efd; 
+} 
+ 
+/* ================================= 
+   BATCH INFO 
+================================= */ 
+ 
+.batch-info { 
+    background: #e8f5e9; 
+    border-left: 4px solid #159957; 
+    border-radius: 10px; 
+    padding: 16px 20px; 
+    margin-bottom: 20px; 
+} 
+ 
+.batch-info strong { 
+    color: #1a2332; 
+    font-weight: 700; 
+} 
+ 
+.batch-info .stat-label { 
+    font-size: 12px; 
+    color: #6b7a8f; 
+} 
+ 
+.batch-info .stat-value { 
+    font-weight: 700; 
+    color: #1a2332; 
+    font-size: 15px; 
+} 
+ 
+.batch-info .stat-value.green { 
+    color: #159957; 
+} 
+ 
+/* ================================= 
+   PRICE PREVIEW 
+================================= */ 
+ 
+.price-preview { 
+    background: #fff3cd; 
+    border-left: 4px solid #ffc107; 
+    border-radius: 10px; 
+    padding: 12px 16px; 
+    margin-top: 10px; 
+    display: none; 
+    font-size: 14px; 
+} 
+ 
+/* ================================= 
+   DIVIDER 
+================================= */ 
+ 
+.divider { 
+    border-top: 1px solid #e8ecf2; 
+    margin: 20px 0; 
+} 
+ 
+/* ================================= 
+   EMPTY STATE 
+================================= */ 
+ 
+.empty-state { 
+    text-align: center; 
+    padding: 40px 20px; 
+    color: #6b7a8f; 
+} 
+ 
+.empty-state i { 
+    font-size: 48px; 
+    color: #d5dbe5; 
+    margin-bottom: 12px; 
+} 
+ 
+/* ================================= 
+   ACTIVITY ITEMS 
+================================= */ 
+ 
+.activity-item { 
+    display: flex; 
+    align-items: center; 
+    gap: 14px; 
+    padding: 12px 0; 
+    border-bottom: 1px solid #f0f2f8; 
+} 
+ 
+.activity-item:last-child { 
+    border-bottom: none; 
+} 
+ 
+.activity-icon { 
+    width: 38px; 
+    height: 38px; 
+    border-radius: 10px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 16px; 
+    flex-shrink: 0; 
+} 
+ 
+.activity-icon.in { 
+    background: #d4f5e6; 
+    color: #159957; 
+} 
+ 
+.activity-icon.out { 
+    background: #fff4d6; 
+    color: #e09b00; 
+} 
+ 
+.activity-icon.defect { 
+    background: #fde8ec; 
+    color: #ef4058; 
+} 
+ 
+.activity-icon.add { 
+    background: #eaf3ff; 
+    color: #1478ff; 
+} 
+ 
+.activity-text { 
+    flex: 1; 
+    font-size: 13px; 
+    color: #1a2332; 
+} 
+ 
+.activity-text strong { 
+    font-weight: 600; 
+} 
+ 
+.activity-date { 
+    font-size: 11px; 
+    color: #7a8395; 
+} 
+ 
+/* ================================= 
+   QUICK ACTION 
+================================= */ 
+ 
+.quick-action { 
+    min-height: 92px; 
+    border-radius: 14px; 
+    color: white; 
+    text-decoration: none; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 18px 22px; 
+    transition: 0.3s; 
+    border: none; 
+} 
+ 
+.quick-action:hover { 
+    color: white; 
+    transform: translateY(-4px); 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); 
+} 
+ 
+.quick-action.blue { 
+    background: linear-gradient(135deg, #1478ff, #0d5cdb); 
+} 
+ 
+.quick-action.green { 
+    background: linear-gradient(135deg, #159957, #0d7a43); 
+} 
+ 
+.quick-action.dark { 
+    background: linear-gradient(135deg, #252b32, #181d24); 
+} 
+ 
+.quick-action.yellow { 
+    background: linear-gradient(135deg, #ffb800, #e09b00); 
+    color: #111827; 
+} 
+ 
+.quick-action.yellow:hover { 
+    color: #111827; 
+} 
+ 
+.quick-icon { 
+    font-size: 28px; 
+} 
+ 
+.quick-text { 
+    flex: 1; 
+    margin-left: 14px; 
+} 
+ 
+.quick-title { 
+    font-size: 15px; 
+    font-weight: 700; 
+} 
+ 
+.quick-subtitle { 
+    font-size: 11px; 
+    opacity: 0.85; 
+    margin-top: 4px; 
+} 
+ 
+.quick-arrow { 
+    font-size: 20px; 
+} 
+ 
+/* ================================= 
+   OVERVIEW CARD 
+================================= */ 
+ 
+.overview-card { 
+    background: white; 
+    border-radius: 16px; 
+    border: none; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); 
+    overflow: hidden; 
+    height: 100%; 
+} 
+ 
+.overview-header { 
+    padding: 20px 24px; 
+    border-bottom: 1px solid #edf0f5; 
+} 
+ 
+.overview-title { 
+    font-size: 17px; 
+    font-weight: 700; 
+    margin: 0; 
+    color: #101a35; 
+} 
+ 
+.overview-body { 
+    padding: 24px; 
+} 
+ 
+/* ================================= 
+   CHART 
+================================= */ 
+ 
+.chart-wrapper { 
+    max-width: 260px; 
+    margin: 0 auto; 
+} 
+ 
+/* ================================= 
+   LEGEND 
+================================= */ 
+ 
+.legend { 
+    margin-top: 10px; 
+} 
+ 
+.legend-item { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    padding: 10px 0; 
+    border-bottom: 1px solid #edf0f5; 
+} 
+ 
+.legend-item:last-child { 
+    border-bottom: none; 
+} 
+ 
+.legend-left { 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    color: #596477; 
+    font-size: 13px; 
+} 
+ 
+.legend-dot { 
+    width: 10px; 
+    height: 10px; 
+    border-radius: 50%; 
+} 
+ 
+.legend-dot.green { 
+    background: #159957; 
+} 
+ 
+.legend-dot.blue { 
+    background: #1478ff; 
+} 
+ 
+.legend-dot.red { 
+    background: #ef4058; 
+} 
+ 
+.legend-number { 
+    font-weight: 700; 
+    color: #18233d; 
+} 
+ 
+/* ================================= 
+   STATUS PANEL 
+================================= */ 
+ 
+.status-panel { 
+    background: #f8fafc; 
+    border-radius: 12px; 
+    padding: 18px 20px; 
+    height: 100%; 
+} 
+ 
+.status-title { 
+    font-size: 14px; 
+    font-weight: 700; 
+    margin-bottom: 14px; 
+    color: #101a35; 
+} 
+ 
+.status-row { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 12px 0; 
+    border-bottom: 1px solid #e8edf3; 
+} 
+ 
+.status-row:last-child { 
+    border-bottom: none; 
+} 
+ 
+.status-name { 
+    font-size: 13px; 
+    color: #596477; 
+} 
+ 
+.status-value { 
+    font-weight: 700; 
+    font-size: 14px; 
+} 
+ 
+.status-value.green { 
+    color: #159957; 
+} 
+ 
+.status-value.blue { 
+    color: #1478ff; 
+} 
+ 
+.status-value.red { 
+    color: #ef4058; 
+} 
+ 
+/* ================================= 
+   SECTION TITLE 
+================================= */ 
+ 
+.section-title { 
+    font-size: 18px; 
+    font-weight: 800; 
+    margin: 28px 0 16px; 
+    color: #101a35; 
+} 
+ 
+/* ================================= 
+   FOOTER 
+================================= */ 
+ 
+.footer { 
+    text-align: center; 
+    padding: 20px; 
+    color: #667085; 
+    font-size: 12px; 
+    border-top: 1px solid #e8ebf0; 
+    margin-top: 20px; 
+} 
+ 
+/* ================================= 
+   PAGE HEADER 
+================================= */ 
+ 
+.page-header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+    margin-bottom: 28px; 
+} 
+ 
+ 
+/* ================================= 
+   SUPPLIER ACTION BUTTONS 
+================================= */ 
+ 
+.supplier-actions { 
+    white-space: nowrap; 
+    vertical-align: middle; 
+} 
+ 
+.supplier-actions .supplier-action-btn { 
+    display: inline-flex !important; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 5px; 
+    border-radius: 8px !important; 
+    padding: 7px 12px !important; 
+    font-size: 13px !important; 
+    font-weight: 600 !important; 
+    line-height: 1.5 !important; 
+    text-decoration: none !important; 
+    cursor: pointer; 
+    transition: 0.2s ease; 
+    margin-right: 4px; 
+} 
+ 
+/* ================================= 
+   EDIT BUTTON - YELLOW 
+================================= */ 
+ 
+.supplier-actions .supplier-edit-btn { 
+    color: #212529 !important; 
+    background-color: #ffc107 !important; 
+    border: 1px solid #ffc107 !important; 
+} 
+ 
+.supplier-actions .supplier-edit-btn:hover { 
+    color: #212529 !important; 
+    background-color: #e0a800 !important; 
+    border-color: #d39e00 !important; 
+    transform: translateY(-1px); 
+} 
+ 
+/* ================================= 
+   DELETE BUTTON - RED (Match sa Staff)
+================================= */ 
+
+.supplier-actions .supplier-delete-btn { 
+    color: #ffffff !important; 
+    background-color: #dc3545 !important; /* Bootstrap Red */
+    border: 1px solid #dc3545 !important; 
+} 
+ 
+.supplier-actions .supplier-delete-btn:hover { 
+    color: #ffffff !important; 
+    background-color: #bb2d3b !important; /* Darker Red on hover */
+    border-color: #b02a37 !important; 
+    transform: translateY(-1px); 
+}
+ 
+/* ========================================= 
+   MOST USED MATERIALS 
+========================================= */ 
+ 
+.most-used-card { 
+    overflow: hidden; 
+    width: 100%; 
+} 
+ 
+.most-used-header { 
+    padding: 20px 24px; 
+} 
+ 
+.most-used-title-wrapper { 
+    display: flex; 
+    align-items: center; 
+    gap: 14px; 
+} 
+ 
+.most-used-icon { 
+    width: 46px; 
+    height: 46px; 
+    border-radius: 12px; 
+    background: #fff1eb; 
+    color: #ff6b35; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 22px; 
+    flex-shrink: 0; 
+} 
+ 
+.most-used-subtitle { 
+    margin-top: 4px; 
+    font-size: 12px; 
+    color: #7a8395; 
+    font-weight: 500; 
+} 
+ 
+.most-used-body { 
+    padding: 8px 24px 22px; 
+} 
+ 
+.most-used-list { 
+    width: 100%; 
+} 
+ 
+.most-used-grid { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 28px; 
+} 
+ 
+.most-used-column { 
+    display: flex; 
+    flex-direction: column; 
+} 
+ 
+.most-used-column + .most-used-column { 
+    border-left: 1px solid #edf0f5; 
+    padding-left: 28px; 
+} 
+ 
+.most-used-item { 
+    display: flex; 
+    align-items: center; 
+    gap: 14px; 
+    padding: 14px 0; 
+    border-bottom: 1px solid #f0f2f7; 
+} 
+ 
+.most-used-item:last-child { 
+    border-bottom: none; 
+} 
+ 
+.most-used-rank { 
+    width: 34px; 
+    height: 34px; 
+    min-width: 34px; 
+    border-radius: 50%; 
+    background: #edf4ff; 
+    color: #1478ff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 13px; 
+    font-weight: 700; 
+} 
+ 
+.most-used-info { 
+    flex: 1; 
+    min-width: 0; 
+} 
+ 
+.most-used-top { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    gap: 12px; 
+    margin-bottom: 7px; 
+} 
+ 
+.most-used-name { 
+    color: #16213b; 
+    font-size: 14px; 
+    font-weight: 700; 
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+} 
+ 
+.most-used-badge { 
+    background: #1478ff; 
+    color: #fff; 
+    border-radius: 20px; 
+    padding: 5px 10px; 
+    font-size: 12px; 
+    font-weight: 700; 
+    white-space: nowrap; 
+} 
+ 
+.most-used-progress { 
+    width: 100%; 
+    height: 6px; 
+    background: #e9eef5; 
+    border-radius: 10px; 
+    overflow: hidden; 
+} 
+ 
+.most-used-progress-bar { 
+    height: 100%; 
+    background: #1478ff; 
+    border-radius: 10px; 
+    transition: width 0.3s ease; 
+} 
+ 
+.most-used-count { 
+    margin-top: 5px; 
+    font-size: 10px; 
+    color: #9aa3b4; 
+    font-weight: 500; 
+} 
+ 
+.most-used-used-text { 
+    margin-top: 6px; 
+    color: #8a93a5; 
+    font-size: 11px; 
+    font-weight: 500; 
+} 
+ 
+.most-used-empty { 
+    text-align: center; 
+    padding: 45px 20px; 
+} 
+ 
+.most-used-empty-icon { 
+    width: 60px; 
+    height: 60px; 
+    margin: 0 auto 14px; 
+    border-radius: 50%; 
+    background: #f3f6fa; 
+    color: #aab3c2; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    font-size: 25px; 
+} 
+ 
+.most-used-empty-title { 
+    color: #26334d; 
+    font-size: 15px; 
+    font-weight: 700; 
+} 
+ 
+.most-used-empty-text { 
+    margin-top: 5px; 
+    color: #8a93a5; 
+    font-size: 12px; 
+} 
+ 
+/* ===================================== 
+   DASHBOARD BALANCED SECTIONS 
+===================================== */ 
+ 
+.dashboard-equal-card { 
+    height: 100%; 
+    min-height: 390px; 
+    display: flex; 
+    flex-direction: column; 
+} 
+ 
+.dashboard-equal-card .overview-body { 
+    flex: 1; 
+} 
+ 
+.dashboard-section-subtitle { 
+    margin-top: 3px; 
+    font-size: 12px; 
+    color: #8a94a8; 
+    font-weight: 500; 
+} 
+ 
+/* ===================================== 
+   RECENT ACTIVITY 
+===================================== */ 
+ 
+.recent-activity-body { 
+    padding-top: 8px; 
+    padding-bottom: 8px; 
+} 
+ 
+.recent-activity-body .activity-item { 
+    min-height: 58px; 
+} 
+ 
+/* ================================= 
+   RESPONSIVE DASHBOARD 
+================================= */ 
+ 
+@media (max-width: 768px) { 
+ 
+    .dashboard-equal-card { 
+        min-height: auto; 
+    } 
+ 
+    .most-used-grid { 
+        grid-template-columns: 1fr; 
+        gap: 0; 
+    } 
+ 
+    .most-used-column + .most-used-column { 
+        border-left: none; 
+        padding-left: 0; 
+    } 
+} 
+/* =========================================
+   INVENTORY ACTIONS — 2 LINES LAYOUT
+   Line 1: [+5] [+10]
+   Line 2: [Stock] [Reorder] [Details] [Edit] [Delete]
+========================================= */
+
+#inventoryTable th:last-child,
+#inventoryTable td:last-child {
+    white-space: nowrap !important;
+    min-width: 420px !important;
+    width: 420px !important;
+    padding: 10px 12px !important;
+    vertical-align: middle !important;
+}
+
+/* Column layout: quick-add sa taas, main actions sa baba */
+#inventoryTable .actions-row {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 6px !important;
+}
+
+/* Row 1: +5 at +10 */
+#inventoryTable .quick-add-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 4px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+}
+
+/* Row 2: Stock, Reorder, Details, Edit, Delete */
+#inventoryTable .inventory-main-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 4px !important;
+}
+
+/* +5 / +10 buttons */
+#inventoryTable .quick-add-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+    border-radius: 6px !important;
+    min-width: 38px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+}
+
+/* Main buttons */
+#inventoryTable .inventory-main-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+    padding: 5px 8px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    line-height: 1.1 !important;
+    border-radius: 6px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+}
+
+#inventoryTable .inventory-main-btn i {
+    font-size: 12px !important;
+}
+/* =========================================
+   INVENTORY SEARCH + FILTER LAYOUT
+========================================= */
+
+.inventory-search-card {
+    padding: 18px 22px !important;
+}
+
+.inventory-search-row {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+}
+
+.inventory-live-search {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+}
+
+.inventory-live-search .search-input {
+    width: 100% !important;
+}
+
+.inventory-stock-filters {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+/* =========================================
+   ADVANCED FILTER CARD
+========================================= */
+
+.inventory-filter-card {
+    padding: 18px 22px !important;
+}
+
+.inventory-filter-box {
+    width: 100% !important;
+}
+
+.inventory-filter-row {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: flex-end !important;
+    gap: 12px !important;
+}
+
+.inventory-filter-supplier-search {
+    flex: 1 1 25% !important;
+    min-width: 0 !important;
+}
+
+.inventory-filter-category {
+    flex: 1 1 20% !important;
+    min-width: 0 !important;
+}
+
+.inventory-filter-supplier {
+    flex: 1 1 20% !important;
+    min-width: 0 !important;
+}
+
+.inventory-filter-apply {
+    flex: 0 0 auto !important;
+    display: flex !important;
+    align-items: flex-end !important;
+}
+
+.inventory-apply-btn {
+    white-space: nowrap !important;
+    padding: 10px 18px !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+}
+
+/* =========================================
+   INVENTORY PAGE HEADER
+========================================= */
+
+.inventory-page-header {
+    padding: 24px 28px !important;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 992px) {
+    .inventory-search-row,
+    .inventory-filter-row {
+        flex-wrap: wrap !important;
+    }
+
+    .inventory-live-search,
+    .inventory-filter-supplier-search,
+    .inventory-filter-category,
+    .inventory-filter-supplier {
+        flex: 1 1 100% !important;
+    }
+
+    .inventory-stock-filters,
+    .inventory-filter-apply {
+        flex: 1 1 100% !important;
+    }
+}
+
+/* =========================================
+   LOGIN PAGE — FINAL (NO DUPLICATES)
+========================================= */
+
+/* Override global body for login page only */
+body.login-page {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #f0f2f8 !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* Centering wrapper — gamit ang min-height sa html at body */
+html:has(body.login-page) {
+    min-height: 100%;
+    height: 100%;
+}
+
+html:has(body.login-page) body.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Background circles */
+body.login-page .login-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.08;
+    z-index: 0;
+    pointer-events: none;
+}
+
+body.login-page .login-bg-circle.one {
+    width: 300px;
+    height: 300px;
+    top: -120px;
+    right: -120px;
+    background: linear-gradient(135deg, #1478ff, #0d5cdb);
+}
+
+body.login-page .login-bg-circle.two {
+    width: 240px;
+    height: 240px;
+    bottom: -100px;
+    left: -100px;
+    background: linear-gradient(135deg, #159957, #0d7a43);
+}
+
+body.login-page .login-wrapper {
+    width: 100%;
+    max-width: 460px; /* Pinalaki mula 380px */
+    position: relative;
+    z-index: 1;
+    margin: 0 auto;
+}
+
+/* Login Card */
+body.login-page .login-card {
+    width: 100%;
+    background: white;
+    border-radius: 18px;
+    padding: 30px 28px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Brand */
+body.login-page .login-brand {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+body.login-page .login-brand-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 12px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #1478ff, #0d5cdb);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    box-shadow: 0 8px 20px rgba(20, 120, 255, 0.25);
+}
+
+body.login-page .login-brand-title {
+    font-size: 14px;
+    font-weight: 800;
+    color: #1a2332;
+    letter-spacing: 0.4px;
+    margin: 0;
+}
+
+body.login-page .login-brand-subtitle {
+    font-size: 9px;
+    color: #7a8395;
+    letter-spacing: 2px;
+    margin: 3px 0 0 0;
+    font-weight: 600;
+}
+
+/* Heading */
+body.login-page .login-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+body.login-page .login-heading h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1a2332;
+    margin: 0 0 4px 0;
+}
+
+body.login-page .login-heading p {
+    font-size: 12px;
+    color: #6b7a8f;
+    margin: 0;
+}
+
+/* Error */
+body.login-page .login-error {
+    border-radius: 8px;
+    font-size: 12px;
+    padding: 8px 12px;
+    margin-bottom: 14px;
+}
+
+/* Form Labels */
+body.login-page .login-card .form-label {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+/* Input Group */
+body.login-page .login-card .input-group-text {
+    background: #fafbfc;
+    border: 1px solid #e2e6ee;
+    border-right: none;
+    border-radius: 8px 0 0 8px;
+    color: #7a8395;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+body.login-page .login-card .input-group .form-control {
+    border-radius: 0 8px 8px 0;
+    border-left: none;
+    padding: 8px 12px;
+    font-size: 13px;
+}
+
+body.login-page .login-card .input-group .form-control:focus {
+    border-color: #1478ff;
+    box-shadow: 0 0 0 3px rgba(20, 120, 255, 0.12);
+}
+
+body.login-page .login-card .input-group:focus-within .input-group-text {
+    border-color: #1478ff;
+    color: #1478ff;
+}
+
+/* Login Button */
+body.login-page .login-button {
+    width: 100%;
+    background: linear-gradient(135deg, #1478ff, #0d5cdb);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: 0.25s;
+    margin-top: 6px;
+    box-shadow: 0 5px 15px rgba(20, 120, 255, 0.25);
+}
+
+body.login-page .login-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(20, 120, 255, 0.35);
+}
+
+/* Footer */
+body.login-page .login-footer {
+    text-align: center;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #edf0f5;
+    font-size: 10px;
+    color: #9aa3b4;
+    line-height: 1.4;
+}
+/* =========================================
+   GLOBAL PAGE LOCK — Para hindi mag-scroll yung buong page
+========================================= */
+
+html, body {
+    height: 100%;
+    max-height: 100vh;
+    overflow: hidden;
+}
+
+/* Yung main content lang ang mag-scroll */
+.main {
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* Yung content area ay may sariling scroll */
+.content {
+    min-height: calc(100vh - 70px);
+}
+/* =========================================
+   SIDEBAR MENU — COMPACT VERSION
+========================================= */
+
+/* Brand — paliitin nang kaunti */
+.sidebar .brand {
+    padding-bottom: 14px !important;
+}
+
+.sidebar .brand-icon {
+    width: 46px !important;
+    height: 46px !important;
+    font-size: 22px !important;
+    margin-bottom: 6px !important;
+    border-radius: 13px !important;
+}
+
+.sidebar .brand-title {
+    font-size: 14px !important;
+    letter-spacing: 0.3px !important;
+}
+
+.sidebar .brand-subtitle {
+    font-size: 8px !important;
+    letter-spacing: 1.5px !important;
+    margin-top: 2px !important;
+}
+
+/* Menu container — bawasan ang margin sa taas */
+.sidebar .sidebar-menu {
+    margin-top: 10px !important;
+}
+
+/* Menu links — paliitin ang padding at font */
+.sidebar .sidebar-menu a {
+    padding: 8px 12px !important;
+    font-size: 12.5px !important;
+    margin-bottom: 2px !important;
+    border-radius: 8px !important;
+    gap: 10px !important;
+}
+
+.sidebar .sidebar-menu a i {
+    font-size: 16px !important;
+    width: 20px !important;
+}
+
+/* Logout — paliitin din */
+.sidebar .sidebar-bottom {
+    padding-top: 10px !important;
+}
+
+.sidebar .logout-link {
+    padding: 8px 12px !important;
+    font-size: 12.5px !important;
+    border-radius: 8px !important;
+    gap: 10px !important;
+}
+
+.sidebar .logout-link i {
+    font-size: 16px !important;
+}
+/* =========================================
+   REORDER REQUESTS — FINAL STYLES
+========================================= */
+
+/* Material ID text below material name */
+.reorder-material-id {
+    font-size: 11px;
+    color: #9aa3b4;
+    margin-top: 2px;
+    font-weight: 400;
+}
+
+/* Requested quantity highlight */
+.reorder-requested-qty {
+    color: #1478ff;
+    font-weight: 700;
+}
+
+/* Date cell */
+.reorder-date-cell {
+    font-size: 12px;
+    color: #6b7a8f;
+}
+
+.reorder-date-cell small {
+    font-size: 10px;
+    color: #9aa3b4;
+}
+
+/* =========================================
+   DETAILS ROW — COMPACT & INTEGRATED
+========================================= */
+
+.reorder-details-row td {
+    background: #f8fafc !important;
+    padding: 10px 18px !important;
+    border-radius: 8px !important;
+    font-size: 12px !important;
+    color: #596477 !important;
+    line-height: 1.6 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    border-top: 1px solid #edf0f5 !important;
+}
+
+.reorder-details-row td:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Details content wrapper — flex row */
+.reorder-details-content {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 20px !important;
+}
+
+/* Individual detail item */
+.reorder-detail-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    font-size: 12px !important;
+}
+
+.reorder-detail-item strong {
+    color: #1a2332 !important;
+    font-weight: 600 !important;
+    font-size: 12px !important;
+}
+
+.reorder-detail-item span {
+    color: #596477 !important;
+    font-size: 12px !important;
+}
+
+/* =========================================
+   ACTION FORM
+========================================= */
+
+.reorder-action-form {
+    min-width: 170px;
+    display: inline-flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.reorder-action-form input {
+    font-size: 11px;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+.reorder-action-form .btn {
+    font-size: 11px;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+/* =========================================
+   BADGE VARIANTS
+========================================= */
+
+.reorder-badge-processed {
+    background: #f0f2f8;
+    color: #6b7a8f;
+}
+
+.reorder-badge-waiting {
+    background: #eaf3ff;
+    color: #0d5cdb;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.reorder-empty-state {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.reorder-empty-state i {
+    font-size: 48px;
+    color: #d5dbe5;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.reorder-empty-state h5 {
+    font-weight: 700;
+    color: #26334d;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.reorder-empty-state p {
+    color: #8a93a5;
+    font-size: 13px;
+    margin: 0;
+}
+/* =========================================
+   REORDER ACTION BUTTONS — EXTRA COMPACT
+========================================= */
+
+/* Paliitin pa yung action form */
+.reorder-action-form {
+    min-width: 100px !important;
+    max-width: 130px !important;
+    display: inline-flex !important;
+    flex-direction: column !important;
+    gap: 3px !important;
+}
+
+/* Paliitin pa yung remarks input */
+.reorder-action-form input.form-control-sm {
+    font-size: 10px !important;
+    padding: 3px 6px !important;
+    border-radius: 5px !important;
+    height: auto !important;
+    min-height: 22px !important;
+    border: 1px solid #e2e6ee !important;
+}
+
+/* Paliitin pa yung buttons */
+.reorder-action-form .btn {
+    font-size: 9.5px !important;
+    padding: 3px 6px !important;
+    border-radius: 5px !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 2px !important;
+    min-width: 0 !important;
+    letter-spacing: 0.2px !important;
+}
+
+/* Paliitin yung icon sa loob ng button */
+.reorder-action-form .btn i {
+    font-size: 10px !important;
+    margin: 0 !important;
+}
+
+/* Bawasan yung gap sa pagitan ng buttons */
+.reorder-action-form .d-flex {
+    gap: 3px !important;
+    display: flex !important;
+    width: 100% !important;
+}
+
+/* Siguraduhing hati-hati yung dalawang button sa space */
+.reorder-action-form .d-flex .btn {
+    flex: 1 1 0 !important;
+}
+
+/* Bawasan yung padding ng Action column */
+.table-modern td:last-child,
+.table-modern th:last-child {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+}
+/* =========================================
+   MATERIAL DETAILS — INFO BOXES
+========================================= */
+
+.material-info-box {
+    background: #f8f9fc;
+    border-radius: 12px;
+    padding: 18px;
+    height: 100%;
+}
+
+.material-info-label {
+    color: #6c757d;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    letter-spacing: 0.3px;
+}
+
+.material-info-value {
+    font-size: 20px;
+    font-weight: 700;
+    color: #212529;
+    line-height: 1.2;
+}
+
+.material-info-value.material-info-green {
+    color: #198754;
+    font-size: 24px;
+}
+
+.material-info-value.material-info-blue {
+    color: #0d6efd;
+    font-size: 24px;
+}
+
+.material-info-value.material-info-purple {
+    color: #6f42c1;
+    font-size: 24px;
+}
+
+/* Section title */
+.material-section-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+    color: #212529;
+}
+
+.material-section-subtitle {
+    margin: 5px 0 0;
+    color: #6c757d;
+    font-size: 13px;
+}
+
+.material-total-received {
+    font-size: 13px;
+    color: #6c757d;
+}
+
+.material-total-received strong {
+    color: #212529;
+}
+/* =========================================
+   INVENTORY FILTERS — COMPACT APPLY BUTTON
+========================================= */
+
+.inventory-filter-apply .btn,
+.inventory-apply-btn {
+    padding: 8px 16px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    line-height: 1.2 !important;
+    white-space: nowrap !important;
+    min-height: 0 !important;
+    height: auto !important;
+}
+
+.inventory-filter-apply .btn i,
+.inventory-apply-btn i {
+    font-size: 13px !important;
+    margin-right: 4px !important;
+}
+/* =========================================
+   STOCK TRANSACTION BUTTONS — COMPACT
+========================================= */
+
+/* Save Transaction + Cancel buttons sa stock.php */
+.card-box .form-card .d-flex.gap-2 .btn,
+.card-box form .d-flex.gap-2 .btn {
+    padding: 7px 14px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    border-radius: 7px !important;
+    line-height: 1.2 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 5px !important;
+}
+
+.card-box .form-card .d-flex.gap-2 .btn i {
+    font-size: 14px !important;
+    margin: 0 !important;
+}
+/* =========================================
+   REORDER REQUEST — SUBMIT BUTTONS (COMPACT)
+========================================= */
+
+/* Submit Reorder Request + Cancel buttons */
+.card-box .form-card form .d-flex.gap-2 .btn,
+.card-box form .d-flex.gap-2 .btn {
+    padding: 8px 18px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    line-height: 1.2 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+
+.card-box .form-card form .d-flex.gap-2 .btn i,
+.card-box form .d-flex.gap-2 .btn i {
+    font-size: 14px !important;
+    margin: 0 !important;
+}
+
+/* Cancel button — para match yung size */
+.card-box form .d-flex.gap-2 .back-btn {
+    padding: 8px 18px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    border-radius: 8px !important;
+    line-height: 1.2 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+/* =========================================
+   ADD MATERIAL — BUTTONS (COMPACT)
+========================================= */
+
+/* Save Item + Cancel buttons */
+.card-box form .d-flex.gap-2 .btn,
+.card-box .form-card form .d-flex.gap-2 .btn {
+    padding: 8px 18px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    line-height: 1.2 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+
+.card-box form .d-flex.gap-2 .btn i,
+.card-box .form-card form .d-flex.gap-2 .btn i {
+    font-size: 14px !important;
+    margin: 0 !important;
+}
+
+/* Cancel button — match sa size */
+.card-box form .d-flex.gap-2 .btn-secondary,
+.card-box form .d-flex.gap-2 .back-btn {
+    padding: 7px 14px !important;
+    font-size: 12px !important;
+    border-radius: 7px !important;
+}
+/* =========================================
+   ADD MATERIAL — SAVE ITEM + CANCEL (FORCE COMPACT)
+========================================= */
+
+/* Lahat ng buttons sa loob ng form sa add.php */
+.card-box form .btn,
+.card-box form button[type="submit"],
+.card-box form .back-btn,
+.card-box form .btn-secondary {
+    padding: 7px 14px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    border-radius: 7px !important;
+    line-height: 1.2 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+    height: auto !important;
+    min-height: 0 !important;
+}
+
+.card-box form .btn i,
+.card-box form button[type="submit"] i,
+.card-box form .back-btn i {
+    font-size: 13px !important;
+    margin: 0 !important;
+}
+
+/* Cancel button — mas maliit pa nang kaunti */
+.card-box form .btn-secondary,
+.card-box form .back-btn {
+    font-weight: 500 !important;
+    background: #e9ecef !important;
+    color: #212529 !important;
+    border: 1px solid #dee2e6 !important;
+}
+/* =========================================
+   ADD MATERIAL FORM — CLEANUP
+========================================= */
+
+/* Tanggalin yung red asterisk */
+.card-box form .form-label .text-danger,
+.card-box form .form-label span[style*="color:#ef4058"],
+.card-box form .form-label span[style*="color: red"],
+.card-box form .form-label span[style*="color:red"] {
+    display: none !important;
+}
+
+/* Select dropdown — itaas yung text sa gitna */
+.card-box form select.form-select {
+    text-align: left !important;
+    padding: 10px 14px !important;
+    color: #1a2332 !important;
+}
+
+/* Placeholder option — gawing gray */
+.card-box form select.form-select option[value=""] {
+    color: #aab3c5 !important;
+}
+
+/* Kapag may value na napili, gawing dark */
+.card-box form select.form-select:valid {
+    color: #1a2332 !important;
+}
+/* =========================================
+   CUSTOM SELECT DROPDOWN ARROW — GLOBAL
+========================================= */
+
+/* Lahat ng form-select sa buong system */
+select.form-select,
+.form-select {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23212529' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='4 6 8 10 12 6'/%3e%3c/svg%3e") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 16px center !important;
+    background-size: 14px !important;
+    padding-right: 42px !important;
+    background-color: #fafbfc !important;
+}
+
+/* Focus state — para hindi mawala yung arrow */
+select.form-select:focus,
+.form-select:focus {
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%231478ff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='4 6 8 10 12 6'/%3e%3c/svg%3e") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 16px center !important;
+    background-size: 14px !important;
+    background-color: #ffffff !important;
+}
+
+/* Hover state */
+select.form-select:hover,
+.form-select:hover {
+    background-color: #ffffff !important;
+}
+/* =========================================
+   HIDE DEFAULT "--" OPTION
+========================================= */
+
+/* Yung "-- Select transaction --" ay naka-hidden na */
+select.form-select option[value=""][disabled],
+select.form-select option[value=""] {
+    color: transparent !important;
+    height: 0 !important;
+    padding: 0 !important;
+    font-size: 0 !important;
+    display: none !important;
+}
+/* =========================================
+   HIDE REASON HELPER TEXT
+========================================= */
+
+#reasonHelp {
+    display: none !important;
+}
+/* =========================================
+   REORDER REQUESTS — UNIFORM TABLE
+========================================= */
+
+/* Table — mas malinis */
+#reorderTable,
+.reorder-requests-table {
+    border-collapse: separate;
+    border-spacing: 0 6px;
+    width: 100%;
+}
+
+/* Material name cell — bold */
+.reorder-requests-table .material-cell strong {
+    color: #1a2332;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Requested quantity — highlight */
+.reorder-requests-table .requested-qty {
+    color: #1478ff;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* Status badges — uniform na size */
+.reorder-requests-table .badge-modern {
+    padding: 5px 12px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.3px !important;
+    border-radius: 50px !important;
+    display: inline-block !important;
+}
+
+/* Action column — same padding */
+.reorder-requests-table td:last-child,
+.reorder-requests-table th:last-child {
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* Details row — mas compact at linis */
+.reorder-details-row td {
+    background: #f8fafc !important;
+    padding: 10px 18px !important;
+    border-radius: 8px !important;
+    font-size: 12px !important;
+    color: #596477 !important;
+    line-height: 1.6 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    border-top: 1px solid #edf0f5 !important;
+}
+
+.reorder-details-row td:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+.reorder-details-content {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 6px 20px !important;
+}
+
+.reorder-detail-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    font-size: 12px !important;
+}
+
+.reorder-detail-item strong {
+    color: #1a2332 !important;
+    font-weight: 600 !important;
+    font-size: 12px !important;
+}
+
+.reorder-detail-item span {
+    color: #596477 !important;
+    font-size: 12px !important;
+}
+
+/* Status badge colors */
+.badge-instock {
+    background: #d4f5e6 !important;
+    color: #0d7a43 !important;
+}
+
+.badge-lowstock {
+    background: #fff4d6 !important;
+    color: #b8860b !important;
+}
+
+.badge-outofstock {
+    background: #fde8ec !important;
+    color: #c62828 !important;
+}
+
+/* Processed badge — mas subtle */
+.reorder-badge-processed {
+    background: #f0f2f8 !important;
+    color: #6b7a8f !important;
+    padding: 5px 12px !important;
+    border-radius: 50px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+}
+
+.reorder-badge-waiting {
+    background: #eaf3ff !important;
+    color: #0d5cdb !important;
+    padding: 5px 12px !important;
+    border-radius: 50px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+}
+
+/* Table cell padding — uniform */
+.reorder-requests-table th,
+.reorder-requests-table td {
+    padding: 12px 16px !important;
+    vertical-align: middle !important;
+}
+
+/* Table header — same sa ibang pages */
+.reorder-requests-table thead th {
+    background: #f8fafc !important;
+    color: #6b7a8f !important;
+    font-weight: 700 !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.8px !important;
+    padding: 14px 16px !important;
+    border-bottom: 2px solid #e8ecf2 !important;
+}
+/* =========================================
+   REORDER ACTIONS — COMPACT (APPROVE/REJECT)
+========================================= */
+
+/* Action form wrapper — siksik */
+.reorder-action-form {
+    min-width: 140px !important;
+    max-width: 160px !important;
+    display: inline-flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+}
+
+/* Remarks input — mas maliit */
+.reorder-action-form input.form-control-sm {
+    font-size: 10px !important;
+    padding: 3px 8px !important;
+    border-radius: 6px !important;
+    height: 24px !important;
+    min-height: 24px !important;
+    border: 1px solid #e2e6ee !important;
+    background: #fafbfc !important;
+}
+
+/* Buttons row — magkasama */
+.reorder-action-form .d-flex {
+    display: flex !important;
+    gap: 4px !important;
+    width: 100% !important;
+}
+
+/* Approve / Reject buttons — compact */
+.reorder-action-form .btn {
+    font-size: 10px !important;
+    padding: 4px 8px !important;
+    border-radius: 6px !important;
+    font-weight: 700 !important;
+    line-height: 1.1 !important;
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    letter-spacing: 0.2px !important;
+    height: 26px !important;
+}
+
+.reorder-action-form .btn i {
+    font-size: 11px !important;
+    margin: 0 !important;
+}
+
+/* Siguraduhing hindi lumalabas sa table */
+.table-modern td:last-child {
+    padding: 10px 10px !important;
+    vertical-align: middle !important;
+    overflow: visible !important;
+}
+
+/* Processed badge — align sa center */
+.reorder-badge-processed,
+.reorder-badge-waiting,
+.badge-modern {
+    display: inline-block !important;
+    padding: 5px 12px !important;
+    border-radius: 50px !important;
+    font-size: 11px !important;
+    font-weight: 600 !important;
+}
+/* =========================================
+   REORDER ACTIONS — 1 LINE COMPACT (FINAL)
+========================================= */
+
+/* Form wrapper — horizontal layout */
+.reorder-action-form {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 4px !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    white-space: nowrap !important;
+}
+
+/* Remarks input — compact */
+.reorder-remarks-input,
+.reorder-action-form input.form-control-sm {
+    font-size: 10px !important;
+    padding: 4px 8px !important;
+    border-radius: 5px !important;
+    height: 26px !important;
+    min-height: 26px !important;
+    border: 1px solid #e2e6ee !important;
+    background: #fafbfc !important;
+    width: 90px !important;
+    min-width: 90px !important;
+    margin: 0 !important;
+}
+
+.reorder-remarks-input:focus,
+.reorder-action-form input.form-control-sm:focus {
+    border-color: #1478ff !important;
+    box-shadow: 0 0 0 2px rgba(20, 120, 255, 0.15) !important;
+    background: white !important;
+}
+
+/* Buttons wrapper — horizontal */
+.reorder-action-buttons,
+.reorder-action-form .d-flex {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+    margin: 0 !important;
+    align-items: center !important;
+}
+
+/* Approve / Reject buttons — compact */
+.reorder-action-form .inventory-main-btn,
+.reorder-action-form .btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+    padding: 4px 8px !important;
+    font-size: 10.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.1 !important;
+    border-radius: 5px !important;
+    white-space: nowrap !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+    min-width: 0 !important;
+    height: 26px !important;
+}
+
+.reorder-action-form .inventory-main-btn i,
+.reorder-action-form .btn i {
+    font-size: 11px !important;
+    margin: 0 !important;
+}
+
+.reorder-action-form .inventory-main-btn:hover,
+.reorder-action-form .btn:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Action column — sapat na lapad */
+.table-modern td:last-child,
+.table-modern th:last-child {
+    padding: 10px 12px !important;
+    vertical-align: middle !important;
+    white-space: nowrap !important;
+    min-width: 240px !important;
+}
+/* =========================================
+   REORDER ACTIONS — 2 LINES (REMARKS ON TOP)
+========================================= */
+
+/* Form wrapper — vertical layout (remarks sa taas) */
+.reorder-action-form {
+    display: inline-flex !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    gap: 5px !important;
+    min-width: 170px !important;
+    max-width: 190px !important;
+    white-space: nowrap !important;
+}
+
+/* Remarks input */
+.reorder-remarks-input,
+.reorder-action-form input.form-control-sm {
+    font-size: 11px !important;
+    padding: 5px 10px !important;
+    border-radius: 6px !important;
+    height: 28px !important;
+    min-height: 28px !important;
+    border: 1px solid #e2e6ee !important;
+    background: #fafbfc !important;
+    width: 100% !important;
+    margin: 0 !important;
+}
+
+.reorder-remarks-input:focus,
+.reorder-action-form input.form-control-sm:focus {
+    border-color: #1478ff !important;
+    box-shadow: 0 0 0 3px rgba(20, 120, 255, 0.12) !important;
+    background: white !important;
+}
+
+/* Buttons wrapper — horizontal (Approve at Reject magkasama) */
+.reorder-action-buttons,
+.reorder-action-form .d-flex {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    gap: 4px !important;
+    margin: 0 !important;
+    width: 100% !important;
+}
+
+/* Approve / Reject buttons */
+.reorder-action-form .inventory-main-btn,
+.reorder-action-form .btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 3px !important;
+    padding: 5px 8px !important;
+    font-size: 10.5px !important;
+    font-weight: 600 !important;
+    line-height: 1.1 !important;
+    border-radius: 6px !important;
+    white-space: nowrap !important;
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    height: 28px !important;
+}
+
+.reorder-action-form .inventory-main-btn i,
+.reorder-action-form .btn i {
+    font-size: 11px !important;
+    margin: 0 !important;
+}
+
+.reorder-action-form .inventory-main-btn:hover,
+.reorder-action-form .btn:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Action column */
+.table-modern td:last-child,
+.table-modern th:last-child {
+    padding: 10px 12px !important;
+    vertical-align: middle !important;
+    min-width: 200px !important;
+}
+/* =========================================
+   REPORTS SUMMARY CARDS — UNIFORM & COMPACT
+========================================= */
+
+/* Cards — pantay-pantay lahat */
+.summary-card {
+    min-height: 150px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: flex-start !important;
+    padding: 18px 16px !important;
+    height: 100% !important;
+}
+
+/* Icon — maliit */
+.summary-card .summary-icon {
+    font-size: 22px !important;
+    margin-bottom: 10px !important;
+    opacity: 0.85 !important;
+}
+
+/* Title — maliit, isang linya lang */
+.summary-card .summary-title {
+    font-size: 10.5px !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    color: #6b7a8f !important;
+    line-height: 1.3 !important;
+    min-height: 28px !important;
+    margin-bottom: 4px !important;
+    display: flex !important;
+    align-items: flex-start !important;
+}
+
+/* Number — maliit */
+.summary-card .summary-number {
+    font-size: 26px !important;
+    font-weight: 800 !important;
+    line-height: 1.1 !important;
+    margin: 0 !important;
+    margin-bottom: 4px !important;
+}
+
+/* Value para sa "Available" — maliit, kasya sa card */
+.summary-card .summary-number.green,
+.summary-card .summary-number.teal {
+    font-size: 18px !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    line-height: 1.2 !important;
+    letter-spacing: -0.3px !important;
+}
+
+/* Label sa baba */
+.summary-card .summary-label {
+    font-size: 10.5px !important;
+    color: #8a93a5 !important;
+    line-height: 1.3 !important;
+    margin-top: auto !important;
+    font-weight: 500 !important;
+}
+
+/* Row wrapper — pantay-pantay */
+.reports-summary-row {
+    --bs-gutter-x: 10px !important;
+    --bs-gutter-y: 10px !important;
+}
+
+/* Column — pare-pareho lapad */
+.reports-summary-row > [class*="col-"] {
+    display: flex !important;
+}
+/* =========================================
+   DASHBOARD SUMMARY CARDS — UNIFORM NUMBERS
+========================================= */
+
+/* Lahat ng summary-number — pantay-pantay */
+.summary-number {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+    margin: 0 !important;
+    margin-top: 4px !important;
+    letter-spacing: -0.5px !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+}
+
+/* Para sa mahahabang value tulad ng "₱352,025.00" */
+.summary-number.green,
+.summary-number.blue,
+.summary-number.yellow,
+.summary-number.red,
+.summary-number.purple,
+.summary-number.teal {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+}
+/* =========================================
+   DASHBOARD SUMMARY CARDS — FORCE UNIFORM
+========================================= */
+
+/* Lahat ng summary-number — FORCE override */
+.summary-card .summary-number,
+.summary-number,
+div.summary-number {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+    margin: 0 !important;
+    margin-top: 4px !important;
+    letter-spacing: -0.5px !important;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    display: block !important;
+}
+
+/* Colors — pantay-pantay din */
+.summary-card .summary-number.blue,
+.summary-card .summary-number.green,
+.summary-card .summary-number.yellow,
+.summary-card .summary-number.red,
+.summary-card .summary-number.purple,
+.summary-card .summary-number.teal {
+    font-size: 28px !important;
+    font-weight: 800 !important;
+    line-height: 1.15 !important;
+}
+/* =========================================
+   NOTIFICATION BELL — FIXED
+========================================= */
+
+.notification-wrapper {
+    position: relative;
+    display: inline-block;
+    margin-right: 12px;
+}
+
+.notification-bell {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #f8fafc;
+    border: 1px solid #e8ebf0;
+    color: #596477;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    cursor: pointer;
+    position: relative;
+    transition: 0.2s ease;
+    padding: 0;
+    outline: none;
+}
+
+.notification-bell:hover {
+    background: #eaf3ff;
+    border-color: #b6d4fe;
+    color: #1478ff;
+}
+
+.notification-bell i {
+    line-height: 1;
+}
+
+.notification-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background: #ef4058;
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+    border: 2px solid white;
+    line-height: 1;
+}
+
+/* DROPDOWN PANEL */
+.notification-dropdown {
+    position: absolute;
+    top: calc(100% + 12px);
+    right: 0;
+    width: 340px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e8ebf0;
+    overflow: hidden;
+    display: none;
+    z-index: 9999;
+}
+
+.notification-dropdown.show {
+    display: block;
+}
+
+.notification-header {
+    padding: 14px 18px;
+    border-bottom: 1px solid #edf0f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1a2332;
+    background: #fafbfc;
+}
+
+.notification-count {
+    background: #eaf3ff;
+    color: #1478ff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 10px;
+}
+
+.notification-body {
+    max-height: 360px;
+    overflow-y: auto;
+}
+
+.notification-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 1px solid #f0f2f8;
+    transition: 0.15s;
+}
+
+.notification-item:last-child {
+    border-bottom: none;
+}
+
+.notification-item:hover {
+    background: #f8fafc;
+    text-decoration: none;
+    color: inherit;
+}
+
+.notification-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.notification-icon.notification-yellow {
+    background: #fff4d6;
+    color: #b8860b;
+}
+
+.notification-icon.notification-red {
+    background: #fde8ec;
+    color: #c62828;
+}
+
+.notification-icon.notification-blue {
+    background: #eaf3ff;
+    color: #0d5cdb;
+}
+
+.notification-icon.notification-purple {
+    background: #f3e8ff;
+    color: #6f42c1;
+}
+.notification-icon.notification-green {
+    background: #d4f5e6;
+    color: #0d7a43;
+}
+
+.notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a2332;
+    margin-bottom: 2px;
+}
+
+.notification-message {
+    font-size: 12px;
+    color: #6b7a8f;
+    line-height: 1.4;
+}
+
+.notification-arrow {
+    color: #c5cbd5;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.notification-empty {
+    padding: 40px 20px;
+    text-align: center;
+    color: #8a93a5;
+}
+
+.notification-empty i {
+    font-size: 36px;
+    color: #d5dbe5;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.notification-empty p {
+    font-size: 13px;
+    margin: 0;
+}
+/* =========================================
+   PROFILE DROPDOWN MENU
+========================================= */
+
+.profile-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.profile {
+    cursor: pointer;
+    user-select: none;
+    transition: 0.2s;
+    padding: 4px 8px;
+    border-radius: 10px;
+}
+
+.profile:hover {
+    background: #f8fafc;
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    min-width: 220px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e8ebf0;
+    overflow: hidden;
+    display: none;
+    z-index: 9999;
+}
+
+.profile-dropdown.show {
+    display: block;
+}
+
+.profile-dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: #1a2332;
+    font-size: 13px;
+    font-weight: 500;
+    border-bottom: 1px solid #f0f2f8;
+    transition: 0.15s;
+}
+
+.profile-dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.profile-dropdown-item:hover {
+    background: #f8fafc;
+    color: #1478ff;
+    text-decoration: none;
+}
+
+.profile-dropdown-item i {
+    font-size: 16px;
+    color: #6b7a8f;
+    width: 20px;
+    text-align: center;
+}
+
+.profile-dropdown-item:hover i {
+    color: #1478ff;
+}
+
+.profile-dropdown-item.active {
+    background: #eaf3ff;
+    color: #1478ff;
+}
+
+.profile-dropdown-item.active i {
+    color: #1478ff;
+}
+
+.profile-dropdown-item.profile-logout:hover {
+    background: #fde8ec;
+    color: #c62828;
+}
+
+.profile-dropdown-item.profile-logout:hover i {
+    color: #c62828;
+}
+
+/* Login page success message */
+.login-success {
+    background: #d4f5e6;
+    color: #0d7a43;
+    border: 1px solid #a7e5c9;
+    border-radius: 10px;
+    padding: 10px 14px;
+    font-size: 13px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.login-success i {
+    font-size: 16px;
+}
+/* =========================================
+   NOTIFICATION READ STATE
+========================================= */
+
+.notification-item.notification-read {
+    opacity: 0.65;
+}
+
+.notification-item.notification-read:hover {
+    opacity: 1;
+    background: #f8fafc;
+}
+
+.notification-dot {
+    width: 8px;
+    height: 8px;
+    background: #1478ff;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-right: 4px;
+    box-shadow: 0 0 0 2px rgba(20, 120, 255, 0.15);
+}
+
+.notification-item.notification-read .notification-dot {
+    display: none;
+}
+/* =========================================
+   TOP MATERIALS BY STOCK — CHART
+========================================= */
+
+.top-stock-chart-wrapper {
+    max-width: 100%;
+    height: 320px;
+    position: relative;
+}
+/* =========================================
+   RECENT ACTIVITY — USER INFO
+========================================= */
+
+.activity-user {
+    font-size: 11px;
+    color: #8a93a5;
+    margin-top: 3px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+}
+/* =========================================
+   REORDER REQUESTS — UNIFORM TABLE
+========================================= */
+
+/* Table — cleaner spacing */
+.reorder-requests-page .table-modern {
+    border-collapse: separate;
+    border-spacing: 0 6px;
+    width: 100%;
+    table-layout: auto;
+}
+
+/* Table header — one line each */
+.reorder-requests-page .table-modern thead th {
+    background: #f8fafc;
+    color: #6b7a8f;
+    font-weight: 700;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    padding: 14px 14px;
+    border: none;
+    border-bottom: 2px solid #e8ecf2;
+    white-space: nowrap;
+    text-align: left;
+}
+
+/* Table body — vertical alignment */
+.reorder-requests-page .table-modern tbody td {
+    background: white;
+    padding: 12px 14px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+    vertical-align: middle;
+    font-size: 13px;
+    color: #1a2332;
+    transition: all 0.2s ease;
+}
+
+/* Material column — bold */
+.reorder-requests-page .table-modern tbody td:nth-child(2) strong {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a2332;
+    display: block;
+    line-height: 1.3;
+}
+
+/* Stock column — plain */
+.reorder-requests-page .table-modern tbody td:nth-child(3) {
+    font-weight: 500;
+    color: #1a2332;
+}
+
+/* Requested column — highlight */
+.reorder-requests-page .table-modern tbody td:nth-child(4) {
+    color: #1478ff;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* Date column — single line format */
+.reorder-requests-page .table-modern tbody td:nth-child(7) {
+    white-space: nowrap;
+    font-size: 12px;
+    color: #6b7a8f;
+    line-height: 1.4;
+}
+
+/* Status badges — uniform */
+.reorder-requests-page .badge-modern {
+    padding: 5px 12px;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 50px;
+    letter-spacing: 0.3px;
+    display: inline-block;
+    white-space: nowrap;
+    text-align: center;
+    line-height: 1.3;
+}
+
+/* Action column — centered */
+.reorder-requests-page .table-modern td:last-child,
+.reorder-requests-page .table-modern th:last-child {
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+/* =========================================
+   REORDER REQUESTS TABLE — MODERN & CLEAN
+========================================= */
+
+/* 1. Ayusin ang table para walang butas sa gitna */
+.reorder-requests-page .table-modern {
+    border-collapse: separate !important;
+    border-spacing: 0 12px !important; /* Distansya ng bawat item */
+    width: 100% !important;
+}
+
+/* 2. Main Row (Yung itaas) */
+.reorder-requests-page .table-modern tbody tr.main-row td {
+    background: #ffffff !important;
+    padding: 16px 18px !important;
+    border-top: 1px solid #e2e8f0 !important;
+    border-bottom: none !important; /* Tinatanggal ang border sa baba para magdikit sa details */
+    vertical-align: middle !important;
+    font-size: 14px !important;
+}
+
+/* Bilugan ang taas ng main row */
+.reorder-requests-page .table-modern tbody tr.main-row td:first-child { border-radius: 12px 0 0 0 !important; border-left: 1px solid #e2e8f0 !important; }
+.reorder-requests-page .table-modern tbody tr.main-row td:last-child { border-radius: 0 12px 0 0 !important; border-right: 1px solid #e2e8f0 !important; }
+
+/* 3. Details Row (Yung ibaba) */
+.reorder-requests-page .table-modern tbody tr.reorder-details-row td {
+    background: #f8fafc !important; /* Light gray */
+    padding: 12px 20px !important;
+    border-radius: 0 0 12px 12px !important; /* Bilugan ang ilalim */
+    border: 1px solid #e2e8f0 !important;
+    border-top: 1px dashed #cbd5e1 !important; /* Dashing line para mukhang connected */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05) !important;
+    font-size: 13px !important;
+    color: #475569 !important;
+    line-height: 1.5 !important;
+}
+
+/* 4. Layout ng Details (Reason, Supplier, etc.) */
+.reorder-details-content {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 10px 24px !important; /* Espasyo sa pagitan ng bawat info */
+}
+
+.reorder-detail-item {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    font-size: 13px !important;
+}
+
+/* Gawing mas maliit at bold ang labels */
+.reorder-detail-item strong {
+    color: #64748b !important;
+    font-weight: 700 !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* Gawing dark ang values */
+.reorder-detail-item span {
+    color: #0f172a !important;
+    font-weight: 600 !important;
+}
+
+/* 5. Status Badges */
+.reorder-requests-page .badge-modern {
+    padding: 6px 14px !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    border-radius: 50px !important;
+    letter-spacing: 0.3px !important;
+    display: inline-block !important;
+}
+
+.reorder-requests-page .badge-completed, 
+.reorder-requests-page .reorder-badge-processed {
+    background: #d1fae5 !important;
+    color: #047857 !important;
+    border: 1px solid #a7f3d0 !important;
+}
+/* =====================================
+   ACTIVITY LOG ACTION BADGES
+===================================== */
+
+.action-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 13px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+/* STOCK IN */
+.action-stock-in {
+    background: #d1fae5;
+    color: #047857;
+    border-color: #a7f3d0;
+}
+
+/* STOCK OUT */
+.action-stock-out {
+    background: #fff3cd;
+    color: #b77900;
+    border-color: #fde68a;
+}
+
+/* STOCK ADJUSTMENT */
+.action-stock-adjustment {
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-color: #bfdbfe;
+}
+
+/* DEFECT */
+.action-defect {
+    background: #fee2e2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+/* ADD MATERIAL */
+.action-add-material {
+    background: #e0f2fe;
+    color: #0369a1;
+    border-color: #bae6fd;
+}
+
+/* EDIT MATERIAL */
+.action-edit-material {
+    background: #ede9fe;
+    color: #6d28d9;
+    border-color: #ddd6fe;
+}
+
+/* DELETE ITEM */
+.action-delete-item {
+    background: #ffe4e6;
+    color: #be123c;
+    border-color: #fecdd3;
+}
+
+/* REORDER REQUEST */
+.action-reorder-request {
+    background: #e5e7eb;
+    color: #4b5563;
+    border-color: #d1d5db;
+}
+
+/* REORDER APPROVED */
+.action-reorder-approved {
+    background: #d1fae5;
+    color: #047857;
+    border-color: #a7f3d0;
+}
+
+/* REORDER REJECTED */
+.action-reorder-rejected {
+    background: #fee2e2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+/* SUPPLIER CONFIRMED */
+.action-supplier-confirmed {
+    background: #ccfbf1;
+    color: #0f766e;
+    border-color: #99f6e4;
+}
+
+/* SUPPLIER ADDED */
+.action-supplier-added {
+    background: #e0f2fe;
+    color: #0369a1;
+    border-color: #bae6fd;
+}
+
+/* PASSWORD CHANGED */
+.action-password-changed {
+    background: #ede9fe;
+    color: #6d28d9;
+    border-color: #ddd6fe;
+}
+
+.action-badge:hover {
+    filter: brightness(0.96);
+}
+
+/* ACTION BADGE DESIGN */
+
+.action-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    border: 1px solid transparent;
+}
+
+/* GREEN */
+.action-stock-in,
+.action-reorder-approved {
+    background: #d1fae5;
+    color: #047857;
+    border-color: #a7f3d0;
+}
+
+/* ORANGE */
+.action-stock-out {
+    background: #fff3cd;
+    color: #b77900;
+    border-color: #fde68a;
+}
+
+/* BLUE */
+.action-stock-adjustment,
+.action-add-material,
+.action-supplier-added {
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-color: #bfdbfe;
+}
+
+/* RED */
+.action-defect,
+.action-delete-item,
+.action-reorder-rejected {
+    background: #fee2e2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+/* PURPLE */
+.action-edit-material,
+.action-password-changed {
+    background: #ede9fe;
+    color: #6d28d9;
+    border-color: #ddd6fe;
+}
+
+/* GRAY */
+.action-reorder-request {
+    background: #e5e7eb;
+    color: #4b5563;
+    border-color: #d1d5db;
+}
+
+/* TEAL */
+.action-supplier-confirmed {
+    background: #ccfbf1;
+    color: #0f766e;
+    border-color: #99f6e4;
+}
+
+/* REPORTS ACTION BADGES - SAME SIZE AS LOGS */
+
+.action-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    border: 1px solid transparent;
+}
+
+.action-stock-in {
+    background: #d1fae5;
+    color: #047857;
+    border-color: #a7f3d0;
+}
+
+.action-stock-out {
+    background: #fff3cd;
+    color: #b77900;
+    border-color: #fde68a;
+}
+
+.action-defect {
+    background: #fee2e2;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+.action-badge i {
+    font-size: 12px;
+}
+
+/* REPORTS ACTION BADGES - COMPACT SIZE */
+
+.report-action-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 5px !important;
+
+    height: 34px !important;
+    min-height: 34px !important;
+    max-height: 34px !important;
+
+    padding: 0 10px !important;
+
+    border-radius: 50px !important;
+    border: 1px solid transparent !important;
+
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+    box-sizing: border-box !important;
+}
+
+.report-action-badge i {
+    font-size: 12px !important;
+    margin: 0 !important;
+    line-height: 1 !important;
+}
+
+.report-action-stockin {
+    background: #d1fae5 !important;
+    color: #047857 !important;
+    border-color: #a7f3d0 !important;
+}
+
+.report-action-stockout {
+    background: #fff3cd !important;
+    color: #b77900 !important;
+    border-color: #fde68a !important;
+}
+
+.report-action-defect {
+    background: #fee2e2 !important;
+    color: #dc2626 !important;
+    border-color: #fecaca !important;
+}
+
+/* =====================================
+   COMPACT REPORT SUMMARY CARDS
+===================================== */
+
+.content .summary-card {
+    width: 100% !important;
+    height: 190px !important;
+    min-height: 190px !important;
+    max-height: 190px !important;
+    padding: 15px 14px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+}
+
+/* Icons */
+.content .summary-card .summary-icon {
+    font-size: 22px !important;
+    margin: 0 0 8px 0 !important;
+}
+
+/* Card titles */
+.content .summary-card .summary-title {
+    font-size: 11px !important;
+    line-height: 1.3 !important;
+    margin: 0 !important;
+}
+
+/* Numbers */
+.content .summary-card .summary-number {
+    font-size: 29px !important;
+    line-height: 1.2 !important;
+    margin: 8px 0 !important;
+}
+
+/* Available / Empty */
+.content .summary-card .report-status-number {
+    font-size: 17px !important;
+    line-height: 1.2 !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+}
+
+/* Bottom labels */
+.content .summary-card .summary-label {
+    font-size: 11px !important;
+    line-height: 1.3 !important;
+    margin-top: auto !important;
+}
+
+/* Card spacing */
+.content .row.g-4.mb-4 {
+    --bs-gutter-y: 16px;
+    --bs-gutter-x: 16px;
+}
+
+@media (max-width: 575px) {
+    .content .summary-card {
+        height: 175px !important;
+        min-height: 175px !important;
+        max-height: 175px !important;
+    }
+}
+
+/* =====================================
+   SUPPLIER LIST HEADER
+===================================== */
+
+.supplier-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 20px;
+}
+
+/* ITO YUNG IN-ADJUST PARA DI MASYADONG MAHABA */
+.supplier-add-trigger {
+    border-radius: 8px !important;
+    padding: 8px 12px !important; /* Binawasan ang gilid (16px naging 12px) */
+    font-size: 13px !important; /* Pinaliit ng konti para pumantay sa haba */
+    font-weight: 600 !important;
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 4px !important; /* Hiniwalay ng konti yung icon sa text */
+    line-height: 1.5 !important;
+}
+
+/* Icon size */
+.supplier-add-trigger i {
+    font-size: 14px !important;
+    margin: 0 !important;
+}
+
+
+/* =====================================
+   ADD SUPPLIER MODAL
+===================================== */
+
+.supplier-add-dialog {
+    max-width: 520px;
+    width: calc(100% - 30px);
+}
+
+.supplier-add-dialog .modal-content {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+}
+
+.supplier-add-dialog .modal-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.supplier-add-dialog .modal-title {
+    font-size: 17px;
+    font-weight: 700;
+    color: #17233c;
+}
+
+.supplier-add-dialog .modal-body {
+    padding: 18px 20px;
+}
+
+.supplier-add-dialog .form-label {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.supplier-add-dialog .form-control {
+    font-size: 13px;
+    padding: 9px 11px;
+    border-radius: 7px;
+}
+
+.supplier-add-dialog textarea.form-control {
+    min-height: 65px;
+}
+
+.supplier-add-dialog .modal-footer {
+    padding: 12px 20px;
+    border-top: 1px solid #edf0f5;
+}
+
+.supplier-add-dialog .modal-footer .btn {
+    font-size: 12px;
+    padding: 8px 14px;
+    border-radius: 7px;
+}
+/* =====================================
+   ADD STAFF MODAL - SAME AS ADD SUPPLIER
+===================================== */
+
+.supplier-add-dialog {
+    max-width: 520px !important;
+    width: calc(100% - 30px);
+    margin: 1.75rem auto;
+}
+
+.supplier-add-content {
+    border: none !important;
+    border-radius: 14px !important;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+}
+
+#addStaffModal .modal-header {
+    padding: 18px 22px;
+    border-bottom: 1px solid #e9edf3;
+}
+
+#addStaffModal .modal-title {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+#addStaffModal .modal-body {
+    padding: 20px 22px;
+}
+
+#addStaffModal .modal-body .mb-3 {
+    margin-bottom: 14px !important;
+}
+
+#addStaffModal .form-label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+#addStaffModal .form-control {
+    min-height: 40px;
+    font-size: 13px;
+    border-radius: 8px;
+}
+
+#addStaffModal .modal-footer {
+    padding: 14px 22px;
+    border-top: 1px solid #e9edf3;
+    gap: 8px;
+}
+/* =========================================
+   STOCK MODAL (IFRAME) STYLES
+========================================= */
+.stock-modal-content {
+    height: 85vh;
+}
+
+.stock-modal-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.stock-modal-title {
+    font-weight: 700;
+}
+
+.stock-modal-body {
+    overflow: hidden;
+    position: relative;
+}
+
+.stock-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+/* =========================================
+   STOCK & REORDER MODAL (IFRAME) STYLES
+========================================= */
+.stock-modal-content {
+    height: 85vh; /* Ginagawang mas mataas ang modal (85% ng screen) */
+}
+
+.stock-modal-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.stock-modal-title {
+    font-weight: 700;
+}
+
+.stock-modal-body {
+    overflow: hidden;
+    position: relative;
+    height: calc(100% - 65px); /* Inaadjust ang height ng body para umubra yung iframe */
+}
+
+.stock-iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+/* =========================================
+   EDIT FORM STYLES (Para sa edit.php)
+========================================= */
+.edit-form-wrapper {
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.edit-form-wrapper .form-control,
+.edit-form-wrapper .form-select {
+    padding: 12px 16px !important;
+    font-size: 15px !important;
+    border-radius: 8px !important;
+    height: auto !important;
+}
+
+.edit-form-wrapper .input-group-text {
+    padding: 12px 16px !important;
+    font-size: 15px !important;
+    background-color: #f8fafc !important;
+    font-weight: 600 !important;
+}
+
+.edit-info-box {
+    background-color: #f0f9ff !important;
+    border: 1px solid #bae6fd !important;
+    border-left: 5px solid #0ea5e9 !important;
+    padding: 16px 20px !important;
+    border-radius: 8px !important;
+    margin-bottom: 24px !important;
+}
+
+.edit-info-box .badge {
+    font-size: 14px !important;
+    padding: 6px 10px !important;
+}
+
+.edit-price-preview {
+    display: none;
+    margin-top: 12px;
+    padding: 15px;
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+/* =========================================
+   EDIT STAT CARDS (Parehas ng Reorder)
+========================================= */
+.edit-stat-card {
+    background-color: #f0fdf4 !important; /* Light green */
+    border-left: 5px solid #22c55e !important; /* Green border */
+    border-radius: 8px !important;
+    padding: 12px 18px !important; /* Saktong padding */
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.edit-stat-card .stat-label {
+    color: #64748b !important;
+    font-size: 12px !important; /* Maliit na label */
+    font-weight: 500 !important;
+    margin-bottom: 2px !important;
+}
+
+.edit-stat-card .stat-value {
+    color: #1e293b !important;
+    font-size: 16px !important; /* Binalik sa normal size, hindi na 24px */
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+}
+/* =========================================
+   USER MANAGEMENT TABLE & BADGES (MODERN)
+========================================= */
+
+/* Table headers */
+.table-modern thead th {
+    background: #f8fafc !important;
+    color: #6b7a8f !important;
+    font-weight: 700 !important;
+    font-size: 11px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.8px !important;
+    padding: 14px 18px !important;
+    border: none !important;
+    border-bottom: 2px solid #e8ecf2 !important;
+}
+
+/* Table cells */
+.table-modern tbody td {
+    background: white !important;
+    padding: 16px 18px !important;
+    border: none !important;
+    border-radius: 10px !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02) !important;
+    vertical-align: middle !important;
+    font-size: 14px !important;
+    color: #1a2332 !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Hover effect sa rows */
+.table-modern tbody tr:hover td {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06) !important;
+    transform: scale(1.002) !important;
+}
+
+/* Modern Role Badges */
+.badge-modern {
+    padding: 6px 14px !important;
+    font-weight: 600 !important;
+    font-size: 11px !important;
+    border-radius: 50px !important;
+    letter-spacing: 0.3px !important;
+    display: inline-block !important;
+    text-align: center !important;
+}
+
+/* Admin Badge (Soft Blue) */
+.badge-admin {
+    background: #e0f2fe !important;
+    color: #0369a1 !important;
+}
+
+/* Staff Badge (Soft Green) */
+.badge-staff {
+    background: #d4f5e6 !important;
+    color: #0d7a43 !important;
+}
+/* =========================================
+   INVENTORY DELETE BUTTON - RED
+========================================= */
+#inventoryTable .deleteBtn {
+    background-color: #dc3545 !important;
+    border-color: #dc3545 !important;
+    color: #ffffff !important;
+}
+
+#inventoryTable .deleteBtn:hover {
+    background-color: #bb2d3b !important;
+    border-color: #b02a37 !important;
+    color: #ffffff !important;
+}
+/* =========================================
+   INVENTORY EDIT BUTTON - DARK GRAY
+========================================= */
+#inventoryTable .open-edit-modal {
+    background-color: #6c757d !important; /* Bootstrap Gray */
+    border-color: #6c757d !important;
+    color: #ffffff !important;
+}
+
+#inventoryTable .open-edit-modal:hover {
+    background-color: #5c636a !important;
+    border-color: #565e64 !important;
+    color: #ffffff !important;
+}
+/* =========================================
+   MODERN RECENT ACTIVITY
+========================================= */
+.recent-activity-body {
+    padding: 0 !important;
+}
+
+.activity-item {
+    display: flex !important;
+    align-items: center !important;
+    gap: 16px !important;
+    padding: 16px 24px !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    transition: background 0.2s ease !important;
+}
+
+.activity-item:hover {
+    background-color: #f8fafc !important;
+}
+
+.activity-item:last-child {
+    border-bottom: none !important;
+}
+
+/* Icon Box */
+.activity-icon {
+    width: 44px !important;
+    height: 44px !important;
+    border-radius: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 20px !important;
+    flex-shrink: 0 !important;
+}
+
+/* Icon Colors (Soft) */
+.activity-icon.in { background: #dcfce7 !important; color: #166534 !important; }
+.activity-icon.out { background: #fef3c7 !important; color: #92400e !important; }
+.activity-icon.defect { background: #fee2e2 !important; color: #991b1b !important; }
+.activity-icon.add { background: #dbeafe !important; color: #1e40af !important; }
+
+/* Content Area */
+.activity-content {
+    flex: 1 !important;
+    min-width: 0 !important;
+}
+
+.activity-header {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-bottom: 4px !important;
+}
+
+.activity-title {
+    font-weight: 600 !important;
+    color: #1e293b !important;
+    font-size: 14px !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+/* Modern Badges */
+.activity-badge {
+    font-size: 11px !important;
+    font-weight: 700 !important;
+    padding: 3px 8px !important;
+    border-radius: 6px !important;
+    line-height: 1 !important;
+}
+
+.badge-in { background: #dcfce7 !important; color: #166534 !important; }
+.badge-out { background: #fef3c7 !important; color: #92400e !important; }
+.badge-defect { background: #fee2e2 !important; color: #991b1b !important; }
+
+/* Meta Info (User & Reason) */
+.activity-meta {
+    font-size: 12px !important;
+    color: #64748b !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+
+.activity-user {
+    font-weight: 600 !important;
+    color: #475569 !important;
+}
+
+.activity-reason {
+    color: #94a3b8 !important;
+    font-style: italic !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+}
+
+.activity-date {
+    font-size: 12px !important;
+    color: #94a3b8 !important;
+    white-space: nowrap !important;
+    font-weight: 500 !important;
+}
+/* =========================================
+   SUPER CLEAN REORDER TABLE
+========================================= */
+
+/* Siguraduhing hindi lalampas sa screen */
+.reorder-requests-page .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.reorder-requests-page .table-modern {
+    width: 100% !important;
+}
+
+/* Paliitin ang padding at font para magkasya lahat ng columns */
+.reorder-requests-page .table-modern th,
+.reorder-requests-page .table-modern td {
+    padding: 12px 8px !important;
+    font-size: 13px !important;
+    vertical-align: middle !important;
+}
+
+/* Gawing compact ang Date column */
+.reorder-requests-page .reorder-date-cell {
+    white-space: nowrap !important;
+    text-align: center;
+}
+
+/* Ayusin ang Actions column (hindi mag-o-overlap) */
+.reorder-requests-page .table-modern th:last-child,
+.reorder-requests-page .table-modern td:last-child {
+    min-width: 120px !important; /* Saktong lapad lang */
+    text-align: center;
+    white-space: nowrap !important;
+}
+
+/* Gawing maliit at maayos ang mga buttons sa actions */
+.reorder-requests-page .table-modern td:last-child .btn {
+    padding: 5px 10px !important;
+    font-size: 12px !important;
+    border-radius: 6px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 4px !important;
+    width: 100% !important; /* Para pantay-pantay silang lahat */
+}
+/* =========================================
+   MANAGE CATEGORIES MODAL STYLES
+========================================= */
+body.iframe-modal-body {
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+    /* Ito ang mag-aayos ng scroll sa loob ng iframe */
+    height: 100vh; 
+    overflow-y: auto; 
+}
+
+.iframe-content {
+    padding: 20px;
+}
+
+/* Pinapantay ang card-box sa loob ng modal (walang shadow, manipis na border) */
+.card-box-flat {
+    box-shadow: none !important; 
+    border: 1px solid #e9ecef !important;
+    background: #fff;
+}
+
+/* Style para sa "No categories found" */
+.empty-state-cell {
+    padding: 30px 0 !important;
+}
+
+.empty-state-icon {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 8px;
+    color: #d5dbe5;
+}
+/* =========================================
+   MANAGE CATEGORIES MODAL STYLES
+========================================= */
+body.iframe-modal-body {
+    background-color: #fff;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    overflow-y: auto;
+}
+
+.iframe-content {
+    padding: 20px;
+}
+
+/* Walang shadow at manipis na border */
+.card-box-flat {
+    box-shadow: none !important; 
+    border: 1px solid #e9ecef !important;
+    background: #fff;
+    
+}
+
+/* Style para sa "No categories found" */
+.empty-state-cell {
+    padding: 30px 0 !important;
+}
+
+.empty-state-icon {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 8px;
+    color: #d5dbe5;
+}
+/* =========================================
+   ACTIVITY LOGS - ACTION BADGES
+========================================= */
+
+.action-badge {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    padding: 0 14px !important;
+    border-radius: 50px !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    line-height: 1 !important; 
+    height: 32px !important; 
+    min-width: 140px !important; 
+    white-space: nowrap !important;
+    border: 1px solid transparent !important;
+    box-sizing: border-box !important;
+}
+
+.action-badge i {
+    font-size: 13px !important;
+    line-height: 1 !important;
+    margin: 0 !important;
+}
+
+/* GREEN - Stock In & Approved */
+.action-stock-in,
+.action-reorder-approved {
+    background: #d1fae5 !important;
+    color: #047857 !important;
+    border-color: #a7f3d0 !important;
+}
+
+/* YELLOW/ORANGE - Stock Out */
+.action-stock-out {
+    background: #fff3cd !important;
+    color: #b77900 !important;
+    border-color: #fde68a !important;
+}
+
+/* BLUE - Adjustments & Suppliers */
+.action-stock-adjustment,
+.action-add-material,
+.action-supplier-added,
+.action-supplier-updated {
+    background: #dbeafe !important;
+    color: #1d4ed8 !important;
+    border-color: #bfdbfe !important;
+}
+
+/* RED - Defects & Deletions */
+.action-defect,
+.action-delete-item,
+.action-reorder-rejected,
+.action-supplier-deleted {
+    background: #fee2e2 !important;
+    color: #dc2626 !important;
+    border-color: #fecaca !important;
+}
+
+/* PURPLE - Edit Material & Password */
+.action-edit-material,
+.action-password-changed {
+    background: #ede9fe !important;
+    color: #6d28d9 !important;
+    border-color: #ddd6fe !important;
+}
+
+/* PINK/ROSE - Categories */
+.action-category-added,
+.action-category-updated,
+.action-category-deleted {
+    background: #fce7f3 !important;
+    color: #be185d !important;
+    border-color: #fbcfe8 !important;
+}
+
+/* ORANGE/AMBER - Reorder Request */
+.action-reorder-request {
+    background: #ffedd5 !important;
+    color: #ea580c !important;
+    border-color: #fed7aa !important;
+}
+
+/* TEAL - Supplier Confirmed */
+.action-supplier-confirmed {
+    background: #ccfbf1 !important;
+    color: #0f766e !important;
+    border-color: #99f6e4 !important;
+}
+
+/* LOGIN / LOGOUT */
+.action-login {
+    background: #dcfce7 !important;
+    color: #15803d !important;
+    border-color: #bbf7d0 !important;
+}
+
+.action-logout {
+    background: #fee2e2 !important;
+    color: #b91c1c !important;
+    border-color: #fecaca !important;
+}
+
+/* UNKNOWN ACTION */
+.action-unknown {
+    background: #e5e7eb !important;
+    color: #4b5563 !important;
+    border-color: #d1d5db !important;
+}
+/* =========================================
+   COMPACT INVENTORY TABLE ACTIONS
+========================================= */
+
+/* Gawing mas maliit ang padding at font ng lahat ng buttons sa inventory table */
+#inventoryTable .inventory-main-btn,
+#inventoryTable .quick-add-btn {
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+    border-radius: 6px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+}
+
+/* Paliitin din yung icon sa loob ng button */
+#inventoryTable .inventory-main-btn i {
+    font-size: 12px !important;
+    margin: 0 !important;
+}
+
+/* Siguraduhing hindi mag-o-overflow ang Actions column */
+#inventoryTable th:last-child,
+#inventoryTable td:last-child {
+    white-space: nowrap !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+/* Ayusin ang spacing ng dalawang row ng buttons (+5/+10 at main buttons) */
+#inventoryTable .actions-row {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 4px !important;
+}
+
+#inventoryTable .inventory-main-actions {
+    display: flex !important;
+    gap: 4px !important;
+    flex-wrap: nowrap !important; /* Para hindi pumunta sa baba ang ibang buttons */
+}
+/* =========================================
+   FIX ITEM CODE COLUMN (MAS MALIIT)
+========================================= */
+
+/* 1. Paliitin ang lapad at padding ng Item Code column */
+#inventoryTable th:first-child,
+#inventoryTable td:first-child {
+    width: 70px !important;      /* Binaba mula 110px pababa sa 70px */
+    min-width: 70px !important;
+    max-width: 70px !important;
+    text-align: center !important;
+    white-space: nowrap !important; 
+    padding: 10px 4px !important; /* Siksik na padding */
+}
+
+/* 2. Header style (ITEM CODE) */
+#inventoryTable th:first-child {
+    font-size: 10px !important;   /* Pinaliit ang font */
+    font-weight: 700 !important;
+    color: #6b7a8f !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+/* 3. Data style (052WE, 034ME) */
+#inventoryTable td:first-child {
+    font-size: 11px !important;   /* Pinaliit mula 13px pababa sa 11px */
+    font-weight: 500 !important;  /* Ginawang normal weight, hindi bold */
+    color: #475569 !important;    /* Ginawang grayish para hindi masyadong dominant */
+}
